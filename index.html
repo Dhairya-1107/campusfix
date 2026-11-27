@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="CampusFix helps students report campus issues and maintenance staff track them through resolution.">
+<title>CampusFix | Campus Maintenance</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="shell top">
+<a class="brand" href="./" aria-label="CampusFix home"><span class="mark" aria-hidden="true">CF</span><span>CampusFix<small>Campus maintenance</small></span></a>
+<div class="roles" aria-label="Switch view"><button data-role="student" aria-pressed="true">Student</button><button data-role="staff" aria-pressed="false">Staff</button></div>
+</div></header>
+<main class="shell">
+<section class="hero">
+<div><h1 id="heading">My complaints</h1><p id="intro">Report a campus issue and follow it through to resolution.</p></div>
+<button class="primary" id="new-ticket">+ New complaint</button>
+</section>
+<section id="stats" class="stats" aria-label="Complaint counts"></section>
+<section class="panel" aria-labelledby="list-title">
+<div class="list-head"><div><h2 id="list-title">Complaint history</h2><p id="count"></p></div><div id="filters" class="filters" hidden>
+<label>Category<select id="category-filter"><option value="">All categories</option></select></label>
+<label>Status<select id="status-filter"><option value="">All statuses</option></select></label>
+</div></div>
+<div id="tickets"></div>
+</section>
+<section class="panel summary" id="summary" aria-labelledby="summary-title" hidden><h2 id="summary-title">Category summary</h2><div id="category-summary"></div></section>
+<footer>Complaints and updates are saved in this browser.</footer>
+</main>
+<dialog id="dialog"><article>
+<header class="modal-header"><h2 id="dialog-title"></h2><button id="close" class="quiet" aria-label="Close dialog">Close</button></header>
+<div id="dialog-body"></div></article></dialog>
+<div id="announcement" class="sr-only" role="status"></div>
+</body></html>
